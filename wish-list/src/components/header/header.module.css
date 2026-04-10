@@ -1,0 +1,13 @@
+.header{
+ 
+    height: 100px;
+    background-color:blanchedalmond;
+}
+
+.wishList{
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 30px;
+    text-align: left;
+  
+}
